@@ -8,15 +8,15 @@ export default function App() {
   return (
     <div className="min-h-screen bg-gray-50">
       {/* Encabezado de navegación */}
-      <header className="bg-green-800 px-6 py-3 shadow-md">
+      <header className="bg-gray-800 px-6 py-3 shadow-md">
         <div className="container mx-auto flex items-center justify-between">
           {/* Marca */}
-          <span className="text-white text-2xl font-extrabold tracking-wide">Mi Salud</span>
+          <span className="text-white text-2xl font-extrabold tracking-wide">Mi Barberia</span>
           {/* Opciones de menú (escritorio) */}
           <nav className="hidden md:flex flex-1 justify-center gap-12">
-            <a href="#" className="text-white text-lg hover:text-gray-300 transition-colors">Inicio</a>
-            <a href="#" className="text-white text-lg hover:text-gray-300 transition-colors">Personal</a>
-            <a href="#" className="text-white text-lg hover:text-gray-300 transition-colors">Ubicaciones</a>
+            <a href="#" className="text-black text-lg hover:text-gray-300 transition-colors">Cortes</a>
+            <a href="#" className="text-black text-lg hover:text-gray-300 transition-colors">Tintes</a>
+            <a href="#" className="text-black text-lg hover:text-gray-300 transition-colors">Estilos</a>
           </nav>
           {/* Botón menú móvil */}
           <button
@@ -32,16 +32,16 @@ export default function App() {
         {/* Menú desplegable móvil */}
         {menuAbierto && (
           <nav className="md:hidden bg-yellow-900 px-4 py-3 rounded-b-lg shadow-lg animate-fade-in">
-            <a href="#" className="block text-white text-base py-2 hover:text-gray-300">Programas de formación</a>
-            <a href="#" className="block text-white text-base py-2 hover:text-gray-300">Sedes</a>
-            <a href="#" className="block text-white text-base py-2 hover:text-gray-300">Mas inf</a>
+            <a href="#" className="block text-white text-base py-2 hover:text-gray-200">Estilos de barberia</a>
+            <a href="#" className="block text-white text-base py-2 hover:text-gray-300">cortes</a>
+            <a href="#" className="block text-white text-base py-2 hover:text-gray-300">y mas</a>
           </nav>
         )}
       </header>
       {/* Sección principal */}
       <section className="max-w-4xl mx-auto mt-20 text-center">
-        <h1 className="text-5xl font-extrabold text-gray-900 mb-7">¡ SENA SOFIA!</h1>
-        <p className="text-2xl text-gray-700 mb-10">Explora Nuestar plataforma donde podras estudiar.</p>
+        <h1 className="text-5xl font-extrabold text-gray-900 mb-7">MI BABERIA</h1>
+        <p className="text-2xl text-gray-700 mb-10">Expertos en la belleza</p>
         {/* Aquí puedes incluir tu formulario o el componente Card */}
         {/* <form>...</form> */}
         {/* <Card /> */}
